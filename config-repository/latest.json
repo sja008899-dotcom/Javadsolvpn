@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "verified",
-  "generated_at": "2026-11-30T16:19:28Z",
-  "last_check_at": "2026-11-30T16:19:28Z",
+  "generated_at": "2026-12-01T07:07:23Z",
+  "last_check_at": "2026-12-01T07:07:23Z",
   "last_check_status": "success",
   "checked_candidates": 350,
   "count": 100,
@@ -11,802 +11,802 @@
   "source_errors": [],
   "configs": [
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.150.152.38:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.150.152.38-0128",
-      "endpoint": "23.150.152.38:19999",
-      "rtt_ms": 53,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0119",
+      "endpoint": "95.215.201.18:19999",
+      "rtt_ms": 30,
+      "verified_at": "2026-12-01T07:07:13Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 1
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0119",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0157",
       "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 53,
-      "verified_at": "2026-11-30T16:19:20Z",
+      "rtt_ms": 33,
+      "verified_at": "2026-12-01T07:07:14Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 2
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0150",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0191",
       "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 56,
-      "verified_at": "2026-11-30T16:19:21Z",
+      "rtt_ms": 34,
+      "verified_at": "2026-12-01T07:07:14Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 3
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0134",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0063",
       "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 57,
-      "verified_at": "2026-11-30T16:19:21Z",
+      "rtt_ms": 55,
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 4
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0157",
-      "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 57,
-      "verified_at": "2026-11-30T16:19:21Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-0089",
+      "endpoint": "173.244.56.9:443",
+      "rtt_ms": 59,
+      "verified_at": "2026-12-01T07:07:14Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 5
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-0089",
-      "endpoint": "173.244.56.9:443",
-      "rtt_ms": 62,
-      "verified_at": "2026-11-30T16:19:20Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.150.152.38:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.150.152.38-0128",
+      "endpoint": "23.150.152.38:19999",
+      "rtt_ms": 59,
+      "verified_at": "2026-12-01T07:07:12Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 6
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0191",
-      "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 67,
-      "verified_at": "2026-11-30T16:19:21Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-0172",
+      "endpoint": "173.244.56.9:443",
+      "rtt_ms": 60,
+      "verified_at": "2026-12-01T07:03:59Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 7
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0063",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0134",
       "endpoint": "95.215.201.18:19999",
-      "rtt_ms": 74,
-      "verified_at": "2026-11-30T16:19:21Z",
+      "rtt_ms": 60,
+      "verified_at": "2026-12-01T07:07:14Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 8
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0150",
+      "endpoint": "95.215.201.18:19999",
+      "rtt_ms": 61,
+      "verified_at": "2026-12-01T07:07:13Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 9
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0059",
       "endpoint": "169.197.142.68:19999",
       "rtt_ms": 85,
-      "verified_at": "2026-11-30T16:19:21Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 9
-    },
-    {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0114",
-      "endpoint": "156.146.38.169:443",
-      "rtt_ms": 93,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 10
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0170",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0127",
       "endpoint": "156.146.38.170:443",
-      "rtt_ms": 96,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "rtt_ms": 88,
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 11
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0127",
-      "endpoint": "156.146.38.170:443",
-      "rtt_ms": 97,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0223",
+      "endpoint": "156.146.38.169:443",
+      "rtt_ms": 91,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 12
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0085",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0114",
       "endpoint": "156.146.38.169:443",
-      "rtt_ms": 98,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "rtt_ms": 92,
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 13
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0223",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0085",
       "endpoint": "156.146.38.169:443",
-      "rtt_ms": 99,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "rtt_ms": 92,
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 14
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.168:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.168-0104",
-      "endpoint": "156.146.38.168:443",
-      "rtt_ms": 100,
-      "verified_at": "2026-11-30T16:16:01Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0170",
+      "endpoint": "156.146.38.170:443",
+      "rtt_ms": 92,
+      "verified_at": "2026-12-01T07:07:15Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 15
     },
     {
       "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.168:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.168-0141",
       "endpoint": "156.146.38.168:443",
-      "rtt_ms": 107,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "rtt_ms": 97,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 16
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0217",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 146,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.168:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.168-0104",
+      "endpoint": "156.146.38.168:443",
+      "rtt_ms": 99,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 17
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.219:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.219-0253",
-      "endpoint": "38.22.17.219:19999",
-      "rtt_ms": 148,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0121",
+      "endpoint": "169.197.142.68:19999",
+      "rtt_ms": 121,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 18
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.95.183:443#%F0%9F%87%A8%F0%9F%87%A6CA-149.22.95.183-0112",
-      "endpoint": "149.22.95.183:443",
-      "rtt_ms": 151,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.169-0199",
+      "endpoint": "156.146.38.169:443",
+      "rtt_ms": 123,
+      "verified_at": "2026-12-01T07:03:59Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 19
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0220",
-      "endpoint": "149.40.57.138:19999",
-      "rtt_ms": 151,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "vmess://ewogICAgImFkZCI6ICJ3d3cuc2hvcGlmeS5jb20iLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICJndWFud2FuZy5hd3Nuby5jb20iLAogICAgImlkIjogIjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9obHMvY2N0djVwaGQubTN1OCIsCiAgICAicG9ydCI6IDQ0MywKICAgICJwcyI6ICLwn4+BUkVMQVktMTA0LjE4LjQyLjE2My0wNDQzIiwKICAgICJ0bHMiOiAidGxzIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwKICAgICJzbmkiOiAiZ3VhbndhbmcuYXdzbm8uY29tIgp9",
+      "endpoint": "www.shopify.com:443",
+      "rtt_ms": 130,
+      "verified_at": "2026-12-01T07:04:00Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 20
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0068",
-      "endpoint": "149.40.57.138:19999",
-      "rtt_ms": 151,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0227",
+      "endpoint": "38.22.17.129:19999",
+      "rtt_ms": 146,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 21
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.134-0163",
-      "endpoint": "149.40.57.134:19999",
-      "rtt_ms": 152,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.219:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.219-0253",
+      "endpoint": "38.22.17.219:19999",
+      "rtt_ms": 146,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 22
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0160",
-      "endpoint": "167.88.63.99:19999",
-      "rtt_ms": 153,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0068",
+      "endpoint": "149.40.57.138:19999",
+      "rtt_ms": 147,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 23
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0144",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0123",
       "endpoint": "167.88.63.99:19999",
-      "rtt_ms": 153,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "rtt_ms": 147,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 24
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0121",
-      "endpoint": "169.197.142.68:19999",
-      "rtt_ms": 153,
-      "verified_at": "2026-11-30T16:19:19Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0155",
+      "endpoint": "149.40.57.138:19999",
+      "rtt_ms": 148,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 25
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.123-0118",
-      "endpoint": "172.111.36.123:19999",
-      "rtt_ms": 154,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0220",
+      "endpoint": "149.40.57.138:19999",
+      "rtt_ms": 150,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 26
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0165",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 154,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.123-0082",
+      "endpoint": "172.111.36.123:19999",
+      "rtt_ms": 150,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 27
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.123-0082",
-      "endpoint": "172.111.36.123:19999",
-      "rtt_ms": 155,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0144",
+      "endpoint": "167.88.63.99:19999",
+      "rtt_ms": 151,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 28
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.123-0169",
       "endpoint": "172.111.36.123:19999",
-      "rtt_ms": 155,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "rtt_ms": 151,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 29
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0124",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 155,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.231-0174",
+      "endpoint": "38.121.43.231:19999",
+      "rtt_ms": 151,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 30
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0188",
-      "endpoint": "38.22.17.129:19999",
-      "rtt_ms": 155,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0217",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 152,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 31
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0198",
-      "endpoint": "38.22.17.129:19999",
-      "rtt_ms": 155,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0123",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 152,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 32
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0123",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 156,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0188",
+      "endpoint": "38.22.17.129:19999",
+      "rtt_ms": 152,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 33
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0227",
-      "endpoint": "38.22.17.129:19999",
-      "rtt_ms": 156,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0160",
+      "endpoint": "167.88.63.99:19999",
+      "rtt_ms": 153,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 34
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0114",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 157,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0198",
+      "endpoint": "38.22.17.129:19999",
+      "rtt_ms": 153,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 35
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.231-0174",
-      "endpoint": "38.121.43.231:19999",
-      "rtt_ms": 157,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.134-0163",
+      "endpoint": "149.40.57.134:19999",
+      "rtt_ms": 156,
+      "verified_at": "2026-12-01T07:07:17Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 36
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.123-0118",
+      "endpoint": "172.111.36.123:19999",
+      "rtt_ms": 156,
+      "verified_at": "2026-12-01T07:07:17Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 37
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0165",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 156,
+      "verified_at": "2026-12-01T07:07:17Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 38
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0124",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 156,
+      "verified_at": "2026-12-01T07:07:18Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 39
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0129",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 156,
+      "verified_at": "2026-12-01T07:07:18Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 40
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.134-0166",
       "endpoint": "149.40.57.134:19999",
       "rtt_ms": 158,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 37
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0129",
-      "endpoint": "38.121.43.18:19999",
-      "rtt_ms": 158,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 38
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.99-0123",
-      "endpoint": "167.88.63.99:19999",
-      "rtt_ms": 161,
-      "verified_at": "2026-11-30T16:19:23Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 39
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0155",
-      "endpoint": "149.40.57.138:19999",
-      "rtt_ms": 163,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 40
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0108",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 171,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 41
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0136",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 171,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.18-0114",
+      "endpoint": "38.121.43.18:19999",
+      "rtt_ms": 159,
+      "verified_at": "2026-12-01T07:07:18Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 42
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0084",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 171,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0086",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 170,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 43
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0099",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 171,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0076",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 170,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 44
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0117",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 171,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0059",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 170,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 45
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0061",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0117",
       "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 172,
-      "verified_at": "2026-11-30T16:16:01Z",
+      "rtt_ms": 170,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 46
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0111",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0088",
       "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 172,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "rtt_ms": 170,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 47
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0195",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 172,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0213",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 171,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 48
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0213",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0199",
       "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:23Z",
+      "rtt_ms": 172,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 49
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0086",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0109",
       "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "rtt_ms": 172,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 50
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0199",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0088",
       "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "rtt_ms": 172,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 51
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0105",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0120",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 172,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 52
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0055",
-      "endpoint": "45.86.51.18:19999",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0107",
+      "endpoint": "185.230.230.18:19999",
       "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 53
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0195",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 173,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 54
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0132",
       "endpoint": "45.86.51.18:19999",
       "rtt_ms": 173,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 54
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0109",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 174,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 55
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0097",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 174,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0040",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 173,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 56
+    },
+    {
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.95.183:443#%F0%9F%87%A8%F0%9F%87%A6CA-149.22.95.183-0221",
+      "endpoint": "149.22.95.183:443",
+      "rtt_ms": 174,
+      "verified_at": "2026-12-01T07:07:20Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 57
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0084",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 174,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 58
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0099",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 174,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 59
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0055",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 174,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 60
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0080",
       "endpoint": "45.86.51.18:19999",
       "rtt_ms": 174,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 57
+      "rank": 61
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0112",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 174,
+      "verified_at": "2026-12-01T07:07:20Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 62
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0108",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 175,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 63
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0105",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 175,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 64
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0097",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 175,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 65
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0087",
       "endpoint": "185.230.230.18:19999",
       "rtt_ms": 175,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 58
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0137",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 175,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 59
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0088",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 175,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 60
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0076",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 61
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0059",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 62
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0107",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 63
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0139",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:24Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 64
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0120",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 65
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0040",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 176,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 66
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0088",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 177,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0139",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 175,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 67
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0137",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 176,
+      "verified_at": "2026-12-01T07:07:19Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 68
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0068",
+      "endpoint": "185.230.230.18:19999",
+      "rtt_ms": 176,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 69
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.178.169-0131",
+      "endpoint": "216.106.178.169:19999",
+      "rtt_ms": 176,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 70
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0054",
       "endpoint": "185.230.230.18:19999",
       "rtt_ms": 177,
-      "verified_at": "2026-11-30T16:19:25Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 68
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0121",
-      "endpoint": "193.151.160.9:19999",
-      "rtt_ms": 178,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 69
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0112",
-      "endpoint": "193.151.160.9:19999",
-      "rtt_ms": 180,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 70
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0086",
-      "endpoint": "193.151.160.9:19999",
-      "rtt_ms": 181,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 71
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0162",
-      "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 181,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0092",
+      "endpoint": "193.151.160.9:19999",
+      "rtt_ms": 177,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 72
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.95.183:443#%F0%9F%87%A8%F0%9F%87%A6CA-149.22.95.183-0221",
-      "endpoint": "149.22.95.183:443",
-      "rtt_ms": 182,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.128.66.32-0106",
+      "endpoint": "38.128.66.32:19999",
+      "rtt_ms": 177,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 73
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0112",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0111",
       "endpoint": "45.86.51.18:19999",
-      "rtt_ms": 183,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "rtt_ms": 177,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 74
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0092",
-      "endpoint": "193.151.160.9:19999",
-      "rtt_ms": 185,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0162",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 178,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 75
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.236:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0165",
-      "endpoint": "37.19.198.236:443",
-      "rtt_ms": 190,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0112",
+      "endpoint": "193.151.160.9:19999",
+      "rtt_ms": 179,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 76
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0142",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 192,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0136",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 179,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 77
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0111",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 192,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0061",
+      "endpoint": "45.86.51.18:19999",
+      "rtt_ms": 181,
+      "verified_at": "2026-12-01T07:07:19Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 78
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.236:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0062",
-      "endpoint": "37.19.198.236:443",
-      "rtt_ms": 192,
-      "verified_at": "2026-11-30T16:16:01Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0086",
+      "endpoint": "193.151.160.9:19999",
+      "rtt_ms": 187,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 79
     },
     {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.243:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0097",
-      "endpoint": "37.19.198.243:443",
-      "rtt_ms": 192,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.95.183:443#%F0%9F%87%A8%F0%9F%87%A6CA-149.22.95.183-0112",
+      "endpoint": "149.22.95.183:443",
+      "rtt_ms": 189,
+      "verified_at": "2026-12-01T07:07:16Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 80
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0068",
-      "endpoint": "185.230.230.18:19999",
-      "rtt_ms": 193,
-      "verified_at": "2026-11-30T16:19:24Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0121",
+      "endpoint": "193.151.160.9:19999",
+      "rtt_ms": 189,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 81
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0081",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0138",
       "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 193,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "rtt_ms": 189,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 82
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0095",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 190,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 83
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0142",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 191,
+      "verified_at": "2026-12-01T07:07:20Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 84
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0054",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 193,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 85
     },
     {
       "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.160:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.160-0115",
       "endpoint": "37.19.198.160:443",
       "rtt_ms": 193,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 83
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0099",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 194,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 84
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0138",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 194,
-      "verified_at": "2026-11-30T16:19:26Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 85
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0073",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 194,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 86
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0058",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 197,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.243:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0097",
+      "endpoint": "37.19.198.243:443",
+      "rtt_ms": 193,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 87
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0077",
       "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 198,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "rtt_ms": 194,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 88
     },
     {
       "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.91.100.39-0148",
       "endpoint": "38.91.100.39:19999",
-      "rtt_ms": 199,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "rtt_ms": 194,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 89
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.91.100.39-0129",
-      "endpoint": "38.91.100.39:19999",
-      "rtt_ms": 202,
-      "verified_at": "2026-11-30T16:19:26Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0099",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 195,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 90
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0054",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0073",
       "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 206,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "rtt_ms": 195,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 91
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0095",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 208,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.236:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0165",
+      "endpoint": "37.19.198.236:443",
+      "rtt_ms": 195,
+      "verified_at": "2026-12-01T07:07:20Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 92
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0079",
-      "endpoint": "193.151.163.18:19999",
-      "rtt_ms": 209,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.236:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0062",
+      "endpoint": "37.19.198.236:443",
+      "rtt_ms": 195,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 93
     },
     {
       "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@37.19.198.160:443#%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.160-0128",
       "endpoint": "37.19.198.160:443",
-      "rtt_ms": 209,
-      "verified_at": "2026-11-30T16:19:25Z",
+      "rtt_ms": 196,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 94
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.128.66.32-0106",
-      "endpoint": "38.128.66.32:19999",
-      "rtt_ms": 221,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0058",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 197,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 95
     },
     {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.178.169-0131",
-      "endpoint": "216.106.178.169:19999",
-      "rtt_ms": 222,
-      "verified_at": "2026-11-30T16:19:22Z",
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.91.100.39-0129",
+      "endpoint": "38.91.100.39:19999",
+      "rtt_ms": 197,
+      "verified_at": "2026-12-01T07:07:21Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 96
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0079",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 198,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 97
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0081",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 199,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 98
+    },
+    {
+      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0111",
+      "endpoint": "193.151.163.18:19999",
+      "rtt_ms": 201,
+      "verified_at": "2026-12-01T07:07:21Z",
+      "verification": "sing-box+HTTPS-through-SOCKS",
+      "rank": 99
     },
     {
       "link": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#%F0%9F%87%A8%F0%9F%87%A6CA-137.184.174.93-0132",
       "endpoint": "137.184.174.93:8080",
       "rtt_ms": 337,
-      "verified_at": "2026-11-30T16:19:27Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 97
-    },
-    {
-      "link": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.87.241:443#%F0%9F%87%AF%F0%9F%87%B5JP-149.22.87.241-0154",
-      "endpoint": "149.22.87.241:443",
-      "rtt_ms": 343,
-      "verified_at": "2026-11-30T16:16:01Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 98
-    },
-    {
-      "link": "ss://YWVzLTEyOC1jZmI6c2hhZG93c29ja3M=@109.201.152.181:443#%F0%9F%87%B3%F0%9F%87%B1NL-109.201.152.181-0158",
-      "endpoint": "109.201.152.181:443",
-      "rtt_ms": 417,
-      "verified_at": "2026-11-30T16:16:01Z",
-      "verification": "sing-box+HTTPS-through-SOCKS",
-      "rank": 99
-    },
-    {
-      "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7GB-38.114.120.221-0180",
-      "endpoint": "38.114.120.221:19999",
-      "rtt_ms": 419,
-      "verified_at": "2026-11-30T16:19:27Z",
+      "verified_at": "2026-12-01T07:07:22Z",
       "verification": "sing-box+HTTPS-through-SOCKS",
       "rank": 100
     }
